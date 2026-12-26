@@ -52,6 +52,14 @@
     - Locating Buffer-space for the Shellcode
     - Exploitation Attempt
 
+<h3>ROP Chaining</h3>
+
+    - Vulnerable Target (NX + ASLR, PIE off)
+    - Controlling RIP / Stack Overflow
+    - Leaking libc via puts@GOT
+    - Recalculating libc Base (ASLR Bypass)
+    - ret2libc ROP Chain (DEP Bypass)
+    - Spawning a Shell
 
 <h3>Advanced Offensive Techniques</h3>
 
