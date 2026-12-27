@@ -5,6 +5,13 @@
 #include <stdio.h>
 #include <unistd.h>
 
+__asm__(
+    ".text\n"
+    ".globl pop_rdi_ret\n"
+    "pop_rdi_ret:\n"
+    "    pop %rdi\n"
+    "    ret\n"
+);
 
 void vuln(void) {
     char buf[64];
