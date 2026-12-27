@@ -61,6 +61,10 @@
     - ret2libc ROP Chain (DEP Bypass)
     - Spawning a Shell
 
+<div align="center">
+    <img src="./ROPChaining/Images/ropexploit.png" />
+</div>
+
 <h3>Advanced Offensive Techniques</h3>
 
     - Rpivot Usage
